@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jornada do Professor · Parte II · Planejar para Ensinar</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f4f7fc;
+            color: #212121;
+            line-height: 1.5;
+        }
+
+        :root {
+            --azul-escuro: #0a2f6c;
+            --azul-claro: #eef3fb;
+            --vermelho: #d32f2f;
+            --branco: #ffffff;
+            --preto: #212121;
+            --cinza-borda: #e0e4e9;
+        }
+
+        .container {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 1.5rem 2rem;
+        }
+
+        header {
+            background-color: var(--azul-escuro);
+            color: white;
+            padding: 0.6rem 0;
+            border-bottom: 4px solid var(--vermelho);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        .header-flex {
+            display: flex;
+            align-items: center;
+            gap: 1.5rem;
+            flex-wrap: wrap;
+        }
+
+        .logo img {
+            max-height: 58px;
+            width: auto;
+            display: block;
+            border-radius: 8px;
+            background: white;
+            padding: 4px;
+        }
+
+        .titulo-header h1 {
+            font-size: 1.8rem;
+            font-weight: 600;
+            letter-spacing: -0.02em;
+        }
+
+        .titulo-header p {
+            font-size: 1rem;
+            opacity: 0.9;
+        }
+
+        h2 {
+            font-size: 1.8rem;
+            font-weight: 600;
+            color: var(--azul-escuro);
+            border-left: 6px solid var(--vermelho);
+            padding-left: 1rem;
+            margin: 2rem 0 1.2rem 0;
+        }
+
+        h3 {
+            font-size: 1.3rem;
+            font-weight: 600;
+            margin: 1rem 0 0.8rem;
+        }
+
+        .step-container {
+            background: white;
+            border-radius: 28px;
+            padding: 1.5rem;
+            margin-bottom: 2rem;
+            border: 1px solid var(--cinza-borda);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+        }
+
+        .step-header {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            border-bottom: 2px solid var(--azul-claro);
+            padding-bottom: 0.8rem;
+            margin-bottom: 1.2rem;
+        }
+
+        .step-number {
+            background-color: var(--vermelho);
+            color: white;
+            width: 40px;
+            height: 40px;
+            border-radius: 40px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 1.3rem;
+        }
+
+        .card-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.2rem;
+            margin: 1rem 0;
+        }
+
+        .resource-card, .lesson-card {
+            background: var(--azul-claro);
+            border-radius: 20px;
+            padding: 1rem;
+            border: 1px solid var(--cinza-borda);
+        }
+
+        button {
+            background-color: var(--azul-escuro);
+            color: white;
+            border: none;
+            padding: 0.6rem 1.2rem;
+            border-radius: 40px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: 0.2s;
+            margin: 0.5rem 0;
+        }
+
+        button:hover {
+            background-color: var(--vermelho);
+        }
+
+        .lesson-select {
+            margin: 0.5rem 0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+        }
+
+        select {
+            padding: 0.4rem;
+            border-radius: 40px;
+            border: 1px solid var(--cinza-borda);
+            background: white;
+        }
+
+        .score-area {
+            background: var(--azul-claro);
+            border-radius: 40px;
+            padding: 1rem;
+            text-align: center;
+            margin: 1rem 0;
+            font-weight: bold;
+        }
+
+        .btn-link {
+            background: var(--azul-escuro);
+            color: white;
+            text-decoration: none;
+            display: inline-block;
+            padding: 0.4rem 1rem;
+            border-radius: 40px;
+            font-size: 0.85rem;
+            margin: 0.2rem;
+        }
+
+        footer {
+            background-color: var(--preto);
+            color: #ccc;
+            padding: 2rem 0;
+            margin-top: 3rem;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container header-flex">
+        <div class="logo">
+            <img src="https://i.ibb.co/0p01LzxB/logo3de.jpg" alt="Logo SEDUC">
+        </div>
+        <div class="titulo-header">
+            <h1>Jornada do Professor · Parte II</h1>
+            <p>Planejar para ensinar: Adaptação estratégica do Material Digital</p>
+        </div>
+    </div>
+</header>
+
+<main class="container">
+    <div class="callout" style="background: #fff1f0; border-left:5px solid var(--vermelho); padding:1rem; border-radius:16px; margin-bottom:2rem;">
+        <i class="fas fa-chalkboard-user"></i> <strong>Objetivo:</strong> Transformar o diagnóstico em planejamento real, adaptando o bloco temático com os recursos da SEDUC (Material Digital, caderno de questões, plataformas).
+    </div>
+
+    <!-- Etapa 1: Mapear recursos -->
+    <div class="step-container">
+        <div class="step-header">
+            <div class="step-number">1</div>
+            <h3>Mapear os recursos disponíveis</h3>
+        </div>
+        <p>A SEDUC oferece diversas ferramentas. Quais podemos usar no bloco temático?</p>
+        <div class="card-grid" id="resourcesGrid">
+            <div class="resource-card">
+                <i class="fas fa-book"></i> <strong>Material Digital (MD)</strong>
+                <p>Livro do Estudante e do Professor com sequências didáticas estruturadas.</p>
+            </div>
+            <div class="resource-card">
+                <i class="fas fa-question-circle"></i> <strong>Caderno de Questões</strong>
+                <p>Atividades complementares e exercícios extras para aprofundamento.</p>
+            </div>
+            <div class="resource-card">
+                <i class="fas fa-laptop-code"></i> <strong>Plataformas Educacionais</strong>
+                <p>Matific, Khan Academy, Tarefa SP – recursos interativos e personalizados.</p>
+            </div>
+        </div>
+        <p><em>Obs: O uso desses recursos será integrado ao longo do bloco.</em></p>
+    </div>
+
+    <!-- Etapa 2: Analisar o bloco temático (exemplo) -->
+    <div class="step-container">
+        <div class="step-header">
+            <div class="step-number">2</div>
+            <h3>Analisar o bloco temático (visão macro)</h3>
+        </div>
+        <p><strong>Bloco: Números Decimais – 8º ano (Anos Finais)</strong></p>
+        <p>Escopo-sequência original com 10 aulas:</p>
+        <div id="originalLessons" style="margin: 1rem 0; display: flex; flex-wrap: wrap; gap: 0.5rem;">
+            <span class="badge" style="background: var(--azul-claro); color: var(--azul-escuro); padding:0.3rem 0.8rem; border-radius:40px;">Aula 1: Introdução</span>
+            <span class="badge" style="background: var(--azul-claro); color: var(--azul-escuro); padding:0.3rem 0.8rem; border-radius:40px;">Aula 2: Composição/decomposição (parte 1)</span>
+            <span class="badge" style="background: var(--azul-claro); color: var(--azul-escuro); padding:0.3rem 0.8rem; border-radius:40px;">Aula 3: Leitura e escrita</span>
+            <span class="badge" style="background: var(--azul-claro); color: var(--azul-escuro); padding:0.3rem 0.8rem; border-radius:40px;">Aula 4: Resolução de problemas (parte 1)</span>
+            <span class="badge" style="background: var(--azul-claro); color: var(--azul-escuro); padding:0.3rem 0.8rem; border-radius:40px;">Aula 5: Comparação/ordenação</span>
+            <span class="badge" style="background: var(--azul-claro); color: var(--azul-escuro); padding:0.3rem 0.8rem; border-radius:40px;">Aula 6: Adição/subtração</span>
+            <span class="badge" style="background: var(--azul-claro); color: var(--azul-escuro); padding:0.3rem 0.8rem; border-radius:40px;">Aula 7: Multiplicação</span>
+            <span class="badge" style="background: var(--azul-claro); color: var(--azul-escuro); padding:0.3rem 0.8rem; border-radius:40px;">Aula 8: Divisão</span>
+            <span class="badge" style="background: var(--azul-claro); color: var(--azul-escuro); padding:0.3rem 0.8rem; border-radius:40px;">Aula 9: Situações-problema</span>
+            <span class="badge" style="background: var(--azul-claro); color: var(--azul-escuro); padding:0.3rem 0.8rem; border-radius:40px;">Aula 10: Avaliação</span>
+        </div>
+        <p>Com base no diagnóstico (Oficina I), identificamos que:</p>
+        <ul style="margin-left: 1.5rem;">
+            <li>A turma tem boa compreensão de leitura e escrita de decimais (aula 3 pode ser condensada).</li>
+            <li>Dificuldade em operações com decimais (adição/subtração) – aula 6 precisa de mais tempo e adaptação.</li>
+            <li>Resolução de problemas (aula 4 e 8) exigem prática extra – ampliar.</li>
+        </ul>
+    </div>
+
+    <!-- Etapa 3: Decidir adaptações (interativo) -->
+    <div class="step-container">
+        <div class="step-header">
+            <div class="step-number">3</div>
+            <h3>Planejar a adaptação do bloco</h3>
+        </div>
+        <p>Escolha como reorganizar as aulas e quais recursos utilizar. Clique para ajustar:</p>
+        <div id="adaptationList"></div>
+        <div class="score-area" id="progressArea"></div>
+        <button id="resetAdapt">🔄 Recomeçar</button>
+        <button id="applyAdapt">✅ Aplicar adaptações e ver novo percurso</button>
+        <div id="resultBlock" style="margin-top: 1.5rem;"></div>
+    </div>
+
+    <!-- Links úteis -->
+    <div class="callout" style="background: var(--azul-claro); border-left-color: var(--azul-escuro);">
+        <i class="fas fa-link"></i> <strong>Recursos complementares:</strong><br>
+        <a href="#" class="btn-link" onclick="alert('Guia do Currículo Priorizado disponível no repositório')">Guia do Currículo Priorizado</a>
+        <a href="#" class="btn-link" onclick="alert('Acesse Matific: https://www.matific.com')">Matific</a>
+        <a href="#" class="btn-link" onclick="alert('Tarefa SP – Sala do Futuro')">Tarefa SP</a>
+    </div>
+</main>
+
+<footer>
+    <div class="container">
+        <p>Baseado no documento oficial – Formação Matemática 2026 | Diretoria de Ensino Caieiras</p>
+        <p>Simulação interativa: planejamento do bloco temático com adaptação estratégica.</p>
+    </div>
+</footer>
+
+<script>
+    // Dados das aulas e opções
+    const lessons = [
+        { id: 1, name: "Aula 1: Introdução aos números decimais", defaultPlan: { alteracao: "normal", recurso: "Material Digital" } },
+        { id: 2, name: "Aula 2: Composição e decomposição (parte 1)", defaultPlan: { alteracao: "normal", recurso: "Material Digital" } },
+        { id: 3, name: "Aula 3: Leitura e escrita de decimais", defaultPlan: { alteracao: "condensar", recurso: "Material Digital" } },
+        { id: 4, name: "Aula 4: Resolução de problemas com decimais (parte 1)", defaultPlan: { alteracao: "ampliar", recurso: "Material Digital" } },
+        { id: 5, name: "Aula 5: Comparação e ordenação", defaultPlan: { alteracao: "normal", recurso: "Material Digital" } },
+        { id: 6, name: "Aula 6: Adição e subtração com decimais", defaultPlan: { alteracao: "adaptar", recurso: "Plataformas (Matific)" } },
+        { id: 7, name: "Aula 7: Multiplicação com decimais", defaultPlan: { alteracao: "normal", recurso: "Material Digital" } },
+        { id: 8, name: "Aula 8: Divisão com decimais", defaultPlan: { alteracao: "ampliar", recurso: "Caderno de Questões" } },
+        { id: 9, name: "Aula 9: Situações-problema com decimais", defaultPlan: { alteracao: "normal", recurso: "Material Digital" } },
+        { id: 10, name: "Aula 10: Avaliação do bloco", defaultPlan: { alteracao: "normal", recurso: "Material Digital" } }
+    ];
+
+    // Opções disponíveis
+    const alteracaoOptions = [
+        { value: "normal", label: "Normal (sem alteração)" },
+        { value: "ampliar", label: "Ampliar (mais tempo/prática)" },
+        { value: "condensar", label: "Condensar (reduzir tempo)" },
+        { value: "adaptar", label: "Adaptar (usar outros recursos)" }
+    ];
+    const recursoOptions = [
+        "Material Digital", "Caderno de Questões", "Plataformas (Matific/Khan)", "Tarefa SP"
+    ];
+
+    let currentAdaptations = [];
+
+    function initAdaptations() {
+        currentAdaptations = lessons.map(lesson => ({
+            id: lesson.id,
+            name: lesson.name,
+            alteracao: lesson.defaultPlan.alteracao,
+            recurso: lesson.defaultPlan.recurso
+        }));
+        renderAdaptationList();
+        updateProgress();
+    }
+
+    function renderAdaptationList() {
+        const container = document.getElementById('adaptationList');
+        container.innerHTML = '';
+        currentAdaptations.forEach((lesson, idx) => {
+            const div = document.createElement('div');
+            div.className = 'lesson-select';
+            div.style.background = '#f9f9f9';
+            div.style.padding = '0.8rem';
+            div.style.borderRadius = '20px';
+            div.style.margin = '0.5rem 0';
+            div.innerHTML = `
+                <strong>${lesson.name}</strong>
+                <div style="display: flex; gap: 0.5rem; flex-wrap: wrap;">
+                    <select data-idx="${idx}" data-type="alteracao" style="padding:0.3rem; border-radius:40px;">
+                        ${alteracaoOptions.map(opt => `<option value="${opt.value}" ${lesson.alteracao === opt.value ? 'selected' : ''}>${opt.label}</option>`).join('')}
+                    </select>
+                    <select data-idx="${idx}" data-type="recurso" style="padding:0.3rem; border-radius:40px;">
+                        ${recursoOptions.map(r => `<option value="${r}" ${lesson.recurso === r ? 'selected' : ''}>${r}</option>`).join('')}
+                    </select>
+                </div>
+            `;
+            container.appendChild(div);
+        });
+        // attach events
+        document.querySelectorAll('select[data-type="alteracao"]').forEach(sel => {
+            sel.addEventListener('change', (e) => {
+                const idx = parseInt(sel.dataset.idx);
+                currentAdaptations[idx].alteracao = sel.value;
+                updateProgress();
+            });
+        });
+        document.querySelectorAll('select[data-type="recurso"]').forEach(sel => {
+            sel.addEventListener('change', (e) => {
+                const idx = parseInt(sel.dataset.idx);
+                currentAdaptations[idx].recurso = sel.value;
+                updateProgress();
+            });
+        });
+    }
+
+    function updateProgress() {
+        const ampliar = currentAdaptations.filter(l => l.alteracao === 'ampliar').length;
+        const condensar = currentAdaptations.filter(l => l.alteracao === 'condensar').length;
+        const adaptar = currentAdaptations.filter(l => l.alteracao === 'adaptar').length;
+        document.getElementById('progressArea').innerHTML = `
+            <i class="fas fa-chart-simple"></i> Adaptações atuais:<br>
+            📈 Ampliadas: ${ampliar} | 📉 Condensadas: ${condensar} | 🛠️ Adaptadas: ${adaptar} | 📘 Normais: ${10 - ampliar - condensar - adaptar}
+        `;
+    }
+
+    function applyAdaptation() {
+        const resultDiv = document.getElementById('resultBlock');
+        const ampliarList = currentAdaptations.filter(l => l.alteracao === 'ampliar');
+        const condensarList = currentAdaptations.filter(l => l.alteracao === 'condensar');
+        const adaptarList = currentAdaptations.filter(l => l.alteracao === 'adaptar');
+        
+        // Simular reorganização (ordem pode ser alterada, mas manteremos a sequência original com indicações)
+        let newOrder = currentAdaptations.map(l => ({ ...l }));
+        // Exemplo: mover aulas ampliadas para depois das condensadas? (apenas ilustrativo)
+        // Para manter simples, apenas exibimos a nova distribuição com observações.
+        let html = `
+            <div style="background: var(--azul-claro); padding:1rem; border-radius:20px;">
+                <h4>📅 Novo percurso planejado (${newOrder.length} aulas)</h4>
+                <ul style="margin-left:1rem;">
+        `;
+        newOrder.forEach(lesson => {
+            let icon = '';
+            if (lesson.alteracao === 'ampliar') icon = '⏱️';
+            else if (lesson.alteracao === 'condensar') icon = '⚡';
+            else if (lesson.alteracao === 'adaptar') icon = '🛠️';
+            else icon = '📘';
+            html += `<li><strong>${lesson.name}</strong> – ${icon} ${lesson.alteracao === 'normal' ? 'normal' : lesson.alteracao} (recurso: ${lesson.recurso})</li>`;
+        });
+        html += `</ul><p><strong>Carga horária final:</strong> ${newOrder.length} aulas. ${ampliarList.length} aulas ampliadas (mais tempo), ${condensarList.length} condensadas (menos tempo), ${adaptarList.length} adaptadas com recursos extras.</p>`;
+        html += `<p><em>Exemplo prático (conforme documento):</em> Aula 2 com foco no Material Digital, aula 6 adaptada com plataformas, redistribuição após aulas práticas.</p>`;
+        html += `</div>`;
+        resultDiv.innerHTML = html;
+    }
+
+    document.getElementById('resetAdapt').addEventListener('click', () => {
+        initAdaptations();
+        document.getElementById('resultBlock').innerHTML = '';
+    });
+    document.getElementById('applyAdapt').addEventListener('click', applyAdaptation);
+
+    initAdaptations();
+</script>
+</body>
+</html>
